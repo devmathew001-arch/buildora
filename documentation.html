@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Documentation & Guides — Buildora" data-ar="دليل التشغيل والتوثيق الفني — بيلدورا">دليل التشغيل والتوثيق الفني — بيلدورا</title>
+    <meta name="description" content="دليل التشغيل الشامل لأنظمة بيلدورا: إعداد الكاشير، ربط طابعات الإيصالات، رسائل الواتساب، إدارة المخازن ومزامنة الفروع.">
+    <meta name="keywords" content="توثيق بيلدورا, دليل تشغيل الكاشير, شرح نظام بيلدورا, ربط طابعة الفواتير, Buildora Documentation, أدلة نقاط البيع">
+    <meta name="author" content="Buildora Technologies">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://buildora.org/documentation.html">
+
+    <!-- Geographic & Regional Targeting (GEO) -->
+    <meta name="geo.region" content="EG">
+    <meta name="geo.placename" content="Cairo, Egypt">
+    <meta name="geo.position" content="30.0444;31.2357">
+    <meta name="ICBM" content="30.0444, 31.2357">
+
+    <!-- Multilingual Hreflang Tags -->
+    <link rel="alternate" hreflang="ar" href="https://buildora.org/documentation.html">
+    <link rel="alternate" hreflang="en" href="https://buildora.org/documentation.html">
+    <link rel="alternate" hreflang="x-default" href="https://buildora.org/documentation.html">
+
+    <!-- Open Graph & Twitter Cards -->
+    <meta property="og:site_name" content="Buildora">
+    <meta property="og:title" content="دليل التشغيل والتوثيق الفني — Buildora Documentation">
+    <meta property="og:description" content="أدلة إعداد وتشغيل أنظمة بيلدورا وإدارة نقاط البيع والمخازن.">
+    <meta property="og:image" content="https://buildora.org/logo.png">
+    <meta property="og:url" content="https://buildora.org/documentation.html">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Buildora Documentation — دليل التوثيق الفني">
+    <meta name="twitter:description" content="أدلة إعداد وتشغيل أنظمة بيلدورا وإدارة نقاط البيع والمخازن.">
+    <meta name="twitter:image" content="https://buildora.org/logo.png">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Buildora System Documentation & User Guides",
+      "description": "Comprehensive technical guides for setting up and operating Buildora POS and business systems.",
+      "url": "https://buildora.org/documentation.html",
+      "author": { "@type": "Organization", "name": "Buildora" },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "الرئيسية (Home)", "item": "https://buildora.org/" },
+          { "@type": "ListItem", "position": 2, "name": "التوثيق الفني (Documentation)", "item": "https://buildora.org/documentation.html" }
+        ]
+      }
+    }
+    </script>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=20260903_v9">
+    <style>
+        body {
+            background: linear-gradient(180deg, 
+                #ffffff 0%, 
+                #f8faff 6%,
+                #e0edff 16%, 
+                #bcd7ff 28%, 
+                #79adff 42%, 
+                #3b82f6 56%, 
+                #524beb 68%, 
+                #7e38ee 78%, 
+                #af38f5 86%, 
+                #e038db 93%, 
+                #ff2e8c 100%
+            ) !important;
+            background-attachment: fixed !important;
+            background-size: cover !important;
+            color: #0f172a !important;
+        }
+        .docs-hero {
+            padding: 140px 0 50px 0;
+            text-align: center;
+        }
+        .docs-card {
+            background: rgba(255, 255, 255, 0.94) !important;
+            backdrop-filter: blur(25px) !important;
+            -webkit-backdrop-filter: blur(25px) !important;
+            border: 1px solid rgba(255, 255, 255, 0.95) !important;
+            border-radius: 28px !important;
+            box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08) !important;
+            padding: clamp(28px, 4vw, 45px);
+            margin-bottom: 30px;
+            transition: transform 0.3s ease;
+        }
+        .docs-card:hover {
+            transform: translateY(-3px);
+        }
+        .step-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #2563eb, #06b6d4);
+            color: #ffffff;
+            font-weight: 900;
+            font-size: 1.1rem;
+            font-family: 'Outfit', sans-serif;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <header id="main-header" class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="header-logo">
+                <div class="logo-icon"><img src="logo.png" alt="Buildora"></div>
+                <span>Buildora</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link" data-en="Home" data-ar="الرئيسية">الرئيسية</a>
+                <a href="systems-catalog.html" class="nav-link" data-en="All Systems" data-ar="جميع الأنظمة">جميع الأنظمة</a>
+                <a href="about.html" class="nav-link" data-en="About Buildora" data-ar="عن بيلدورا">عن بيلدورا</a>
+                <a href="documentation.html" class="nav-link active" data-en="Documentation" data-ar="التوثيق" style="color: #2563eb !important; font-weight: 800;">التوثيق</a>
+                <a href="index.html#faq" class="nav-link" data-en="FAQ" data-ar="الأسئلة الشائعة">FAQ</a>
+            </nav>
+            <div class="nav-actions">
+                                <!-- Country & Currency Selector -->
+                <div class="country-selector-wrap" id="header-country-selector">
+                    <button type="button" class="country-selector-btn" id="country-selector-trigger" onclick="toggleCountryDropdown(event)" aria-label="Select Country & Currency">
+                        <span class="country-flag" style="display:inline-flex;align-items:center;"><img src="flags/eg.svg" width="24" height="16" alt="Egypt" class="country-flag-icon" style="width:24px !important; height:16px !important; max-width:24px !important; max-height:16px !important; min-width:24px !important; min-height:16px !important; border-radius:3px !important; object-fit:cover !important; display:inline-block !important; vertical-align:middle !important; flex-shrink:0 !important; box-shadow:0 1px 3px rgba(0,0,0,0.2) !important; border:1px solid rgba(0,0,0,0.08) !important;"></span>
+                        <span class="country-name">مصر</span>
+                        <span class="country-currency-pill">EGP</span>
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="dropdown-arrow"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="country-dropdown-menu" id="country-dropdown-menu">
+                        <div class="country-dropdown-header">
+                            <span data-en="Select Country & Currency" data-ar="اختر الدولة والعملة">اختر الدولة والعملة</span>
+                        </div>
+                        <button type="button" class="country-option-item active" data-country-id="EG" onclick="setCountry('EG')">
+                            <div class="country-item-left">
+                                <span class="country-item-flag" style="display:inline-flex;align-items:center;"><img src="flags/eg.svg" width="24" height="16" alt="Egypt" class="country-flag-icon-lg" style="width:24px !important; height:16px !important; max-width:24px !important; max-height:16px !important; min-width:24px !important; min-height:16px !important; border-radius:3px !important; object-fit:cover !important; display:inline-block !important; vertical-align:middle !important; flex-shrink:0 !important; box-shadow:0 1px 3px rgba(0,0,0,0.2) !important; border:1px solid rgba(0,0,0,0.08) !important;"></span>
+                                <div>
+                                    <div class="country-item-name" data-en="Egypt" data-ar="مصر">مصر</div>
+                                    <div class="country-item-sub">EGP • ج.م (RTL)</div>
+                                </div>
+                            </div>
+                            <span class="country-item-check">✓</span>
+                        </button>
+                        <button type="button" class="country-option-item" data-country-id="SA" onclick="setCountry('SA')">
+                            <div class="country-item-left">
+                                <span class="country-item-flag" style="display:inline-flex;align-items:center;"><img src="flags/sa.svg" width="24" height="16" alt="Saudi Arabia" class="country-flag-icon-lg" style="width:24px !important; height:16px !important; max-width:24px !important; max-height:16px !important; min-width:24px !important; min-height:16px !important; border-radius:3px !important; object-fit:cover !important; display:inline-block !important; vertical-align:middle !important; flex-shrink:0 !important; box-shadow:0 1px 3px rgba(0,0,0,0.2) !important; border:1px solid rgba(0,0,0,0.08) !important;"></span>
+                                <div>
+                                    <div class="country-item-name" data-en="Saudi Arabia" data-ar="المملكة العربية السعودية">المملكة العربية السعودية</div>
+                                    <div class="country-item-sub">SAR • ر.س (RTL)</div>
+                                </div>
+                            </div>
+                            <span class="country-item-check">✓</span>
+                        </button>
+                        <button type="button" class="country-option-item coming-soon" data-country-id="AE" onclick="setCountry('AE')">
+                            <div class="country-item-left">
+                                <span class="country-item-flag" style="display:inline-flex;align-items:center;"><img src="flags/ae.svg" width="24" height="16" alt="UAE" class="country-flag-icon-lg" style="width:24px !important; height:16px !important; max-width:24px !important; max-height:16px !important; min-width:24px !important; min-height:16px !important; border-radius:3px !important; object-fit:cover !important; display:inline-block !important; vertical-align:middle !important; flex-shrink:0 !important; box-shadow:0 1px 3px rgba(0,0,0,0.2) !important; border:1px solid rgba(0,0,0,0.08) !important;"></span>
+                                <div>
+                                    <div class="country-item-name" data-en="United Arab Emirates" data-ar="الإمارات العربية المتحدة">الإمارات العربية المتحدة</div>
+                                    <div class="country-item-sub">AED • د.إ (LTR)</div>
+                                </div>
+                            </div>
+                            <span class="country-badge-soon" data-en="Soon" data-ar="قريباً">قريباً</span>
+                        </button>
+                        <!-- Kuwait (Coming Soon) -->
+                        <button type="button" class="country-option-item coming-soon" data-country-id="KW" onclick="setCountry('KW')">
+                            <div class="country-item-left">
+                                <span class="country-item-flag" style="display:inline-flex;align-items:center;"><img src="flags/kw.svg" width="24" height="16" alt="Kuwait" class="country-flag-icon-lg" style="width:24px !important; height:16px !important; max-width:24px !important; max-height:16px !important; min-width:24px !important; min-height:16px !important; border-radius:3px !important; object-fit:cover !important; display:inline-block !important; vertical-align:middle !important; flex-shrink:0 !important; box-shadow:0 1px 3px rgba(0,0,0,0.2) !important; border:1px solid rgba(0,0,0,0.08) !important;"></span>
+                                <div>
+                                    <div class="country-item-name" data-en="Kuwait" data-ar="الكويت">الكويت</div>
+                                    <div class="country-item-sub">KWD • د.ك</div>
+                                </div>
+                            </div>
+                            <span class="country-badge-soon" data-en="Soon" data-ar="قريباً">قريباً</span>
+                        </button>
+                        <!-- Qatar (Coming Soon) -->
+                        <button type="button" class="country-option-item coming-soon" data-country-id="QA" onclick="setCountry('QA')">
+                            <div class="country-item-left">
+                                <span class="country-item-flag" style="display:inline-flex;align-items:center;"><img src="flags/qa.png" onerror="this.src='flags/qa.svg'" width="24" height="16" alt="Qatar" class="country-flag-icon-lg" style="width:24px !important; height:16px !important; max-width:24px !important; max-height:16px !important; min-width:24px !important; min-height:16px !important; border-radius:3px !important; object-fit:cover !important; display:inline-block !important; vertical-align:middle !important; flex-shrink:0 !important; box-shadow:0 1px 3px rgba(0,0,0,0.2) !important; border:1px solid rgba(0,0,0,0.08) !important;"></span>
+                                <div>
+                                    <div class="country-item-name" data-en="Qatar" data-ar="قطر">قطر</div>
+                                    <div class="country-item-sub">QAR • ر.ق</div>
+                                </div>
+                            </div>
+                            <span class="country-badge-soon" data-en="Soon" data-ar="قريباً">قريباً</span>
+                        </button>
+                        <div class="dropdown-lang-row">
+                            <span data-en="Language" data-ar="اللغة">اللغة</span>
+                            <div class="dropdown-lang-pills">
+                                <button type="button" class="dropdown-lang-btn" id="dropdown-lang-en" onclick="setLanguage('en')">English</button>
+                                <button type="button" class="dropdown-lang-btn active" id="dropdown-lang-ar" onclick="setLanguage('ar')">العربية</button>
+                            </div>
+                        </div>
+                        <div class="dropdown-admin-link" onclick="openAdminLocalizationModal()">
+                            ⚙️ <span data-en="Localization Settings" data-ar="إعدادات العملات والتوطين">إعدادات العملات والتوطين</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display:none;">
+                    <button id="btn-lang-en" onclick="setLanguage('en')"></button>
+                    <button id="btn-lang-ar" onclick="setLanguage('ar')"></button>
+                </div>
+                    <button class="lang-btn active" id="btn-lang-ar" onclick="setLanguage('ar')">ع</button>
+                </div>
+                <a href="systems-catalog.html" class="btn btn-primary" data-en="Explore All Systems 🚀" data-ar="استكشف جميع الأنظمة 🚀">
+                    <span>استكشف جميع الأنظمة</span> 🚀
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="docs-hero">
+            <div style="display: inline-flex; align-items: center; gap: 8px; background: rgba(37, 99, 235, 0.08); border: 1px solid rgba(37, 99, 235, 0.2); padding: 6px 16px; border-radius: 999px; font-size: 0.84rem; font-weight: 800; color: #1d4ed8; margin-bottom: 16px;">
+                <span>📚</span>
+                <span data-en="KNOWLEDGEBASE & HARDWARE SETUP" data-ar="مركز المعرفة ودليل إعداد الأجهزة">مركز المعرفة ودليل إعداد الأجهزة</span>
+            </div>
+            <h1 style="font-size: clamp(2.4rem, 5vw, 3.8rem); font-weight: 900; color: #0f172a; margin-bottom: 18px;" data-en="Documentation & System Guides" data-ar="دليل التشغيل والتوثيق الفني">دليل التشغيل والتوثيق الفني</h1>
+            <p style="font-size: 1.15rem; color: #475569; max-width: 760px; margin: 0 auto; line-height: 1.7;" data-en="Step-by-step guides to activate your system, pair POS receipt printers, configure automated WhatsApp alerts, and manage multi-branch operations." data-ar="خطوات سهلة ومباشرة لتهيئة نظامك، ربط طابعات الفواتير والباركود، تفعيل تنبيهات الواتساب التلقائية، وإدارة الفروع المتعددة.">
+                خطوات سهلة ومباشرة لتهيئة نظامك، ربط طابعات الفواتير والباركود، تفعيل تنبيهات الواتساب التلقائية، وإدارة الفروع المتعددة.
+            </p>
+        </div>
+
+        <div style="max-width: 900px; margin: 0 auto 80px auto;">
+            
+            <!-- Guide 1 -->
+            <div class="docs-card">
+                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+                    <div class="step-num">01</div>
+                    <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin: 0;" data-en="Instant Cloud Activation & First Login" data-ar="التفعيل السحابي وتسجيل الدخول الأول">التفعيل السحابي وتسجيل الدخول الأول</h2>
+                </div>
+                <p style="font-size: 1rem; color: #475569; line-height: 1.8; margin-bottom: 12px;" data-en="Once your license is activated, you will receive your secure cloud URL and master credentials. Open the URL in Google Chrome, Safari, or Microsoft Edge. Change your default temporary password immediately from System Settings > Security." data-ar="بمجرد تأكيد الترخيص، ستصلك رسالة عبر الواتساب والبريد الإلكتروني تحتوي على الرابط السحابي الخاص بك وبيانات المدير الأساسية. افتح الرابط في أي متصفح (كروم، سفاري، إيدج)، ثم قم بتغيير كلمة المرور المؤقتة فوراً من شاشة: إعدادات النظام > الأمان.">
+                    بمجرد تأكيد الترخيص، ستصلك رسالة عبر الواتساب والبريد الإلكتروني تحتوي على الرابط السحابي الخاص بك وبيانات المدير الأساسية. افتح الرابط في أي متصفح (كروم، سفاري، إيدج)، ثم قم بتغيير كلمة المرور المؤقتة فوراً من شاشة: إعدادات النظام > الأمان.
+                </p>
+            </div>
+
+            <!-- Guide 2 -->
+            <div class="docs-card">
+                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+                    <div class="step-num">02</div>
+                    <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin: 0;" data-en="Thermal Printer (ESC/POS) & Barcode Setup" data-ar="توصيل طابعة الفواتير وقارئ الباركود">توصيل طابعة الفواتير وقارئ الباركود</h2>
+                </div>
+                <p style="font-size: 1rem; color: #475569; line-height: 1.8; margin-bottom: 12px;" data-en="Connect your thermal receipt printer (USB, Network LAN, or Bluetooth). From the POS cashier screen, open Printer Settings, select 80mm or 58mm paper size, and enable Direct Silent Printing to print customer bills and kitchen orders automatically without browser print dialogs." data-ar="قم بتوصيل طابعة الإيصالات الحرارية (سواء عبر USB، شبكة الكابل LAN، أو البلوتوث). من شاشة الكاشير، ادخل على إعدادات الطباعة واختر مقاس الورق (80mm أو 58mm)، وفعل خيار الطباعة الصامتة المباشرة لطباعة الفواتير وتذاكر المطبخ بلمسة واحدة دون فتح نوافذ المتصفح.">
+                    قم بتوصيل طابعة الإيصالات الحرارية (سواء عبر USB، شبكة الكابل LAN، أو البلوتوث). من شاشة الكاشير، ادخل على إعدادات الطباعة واختر مقاس الورق (80mm أو 58mm)، وفعل خيار الطباعة الصامتة المباشرة لطباعة الفواتير وتذاكر المطبخ بلمسة واحدة دون فتح نوافذ المتصفح.
+                </p>
+            </div>
+
+            <!-- Guide 3 -->
+            <div class="docs-card">
+                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+                    <div class="step-num">03</div>
+                    <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin: 0;" data-en="Automated WhatsApp Messaging Integration" data-ar="تفعيل رسائل الواتساب التلقائية للعملاء">تفعيل رسائل الواتساب التلقائية للعملاء</h2>
+                </div>
+                <p style="font-size: 1rem; color: #475569; line-height: 1.8; margin-bottom: 12px;" data-en="To send automated invoice receipts, order tracking links, or booking confirmations directly to your clients' WhatsApp: go to Integrations > WhatsApp Cloud API, enter your phone number, and scan the pairing QR code once. All order triggers will execute autonomously 24/7." data-ar="لإرسال إيصالات الدفع وتحديثات الشحن وروابط تتبع الطلبات أو تأكيدات الحجوزات تلقائياً على واتساب العميل: توجه إلى شاشة التكاملات > ربط الواتساب، وامسح كود QR لمرة واحدة فقط. بعد ذلك سيتولى النظام إرسال الرسائل التلقائية على مدار الساعة.">
+                    لإرسال إيصالات الدفع وتحديثات الشحن وروابط تتبع الطلبات أو تأكيدات الحجوزات تلقائياً على واتساب العميل: توجه إلى شاشة التكاملات > ربط الواتساب، وامسح كود QR لمرة واحدة فقط. بعد ذلك سيتولى النظام إرسال الرسائل التلقائية على مدار الساعة.
+                </p>
+            </div>
+
+            <!-- Guide 4 -->
+            <div class="docs-card">
+                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+                    <div class="step-num">04</div>
+                    <h2 style="font-size: 1.4rem; font-weight: 800; color: #0f172a; margin: 0;" data-en="Multi-Branch & Warehouse Sync" data-ar="إدارة الفروع ومزامنة المخازن">إدارة الفروع ومزامنة المخازن</h2>
+                </div>
+                <p style="font-size: 1rem; color: #475569; line-height: 1.8; margin-bottom: 12px;" data-en="Add unlimited branches and stock locations from Central Management. Any sale made at any cashier immediately updates centralized inventory levels in real-time, preventing out-of-stock discrepancies between your physical retail points and online store." data-ar="يمكنك إضافة أي عدد من الفروع والمخازن من لوحة الإدارة المركزية. أي فاتورة بيع تتم في أي كاشير تقوم بخصم الصنف فورياً من مخزن الفرع وتحديث المخزون العام لحظة بلحظة لتجنب أي عجز في المنتجات.">
+                    يمكنك إضافة أي عدد من الفروع والمخازن من لوحة الإدارة المركزية. أي فاتورة بيع تتم في أي كاشير تقوم بخصم الصنف فورياً من مخزن الفرع وتحديث المخزون العام لحظة بلحظة لتجنب أي عجز في المنتجات.
+                </p>
+            </div>
+
+            <!-- Guide 5 Support Box -->
+            <div class="docs-card" style="border: 1.5px solid rgba(37, 99, 235, 0.25); background: rgba(37, 99, 235, 0.04) !important;">
+                <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 12px;">
+                    <span style="font-size: 1.5rem;">👨‍💻</span>
+                    <h2 style="font-size: 1.35rem; font-weight: 900; color: #0f172a; margin: 0;" data-en="Need Direct Remote Assistance?" data-ar="تحتاج مساعدة فنية مباشرة أو ضبط للأجهزة؟">تحتاج مساعدة فنية مباشرة أو ضبط للأجهزة؟</h2>
+                </div>
+                <p style="font-size: 1rem; color: #475569; line-height: 1.8; margin-bottom: 16px;" data-en="Our engineering support team is available to connect remotely via AnyDesk to configure your thermal printer drivers, network IPs, and team accounts." data-ar="فريق الدعم الفني جاهز لمساعدتك عن بعد عبر AnyDesk لضبط تعريفات الطابعات وتوصيل شبكات الكاشير مجاناً.">
+                    فريق الدعم الفني جاهز لمساعدتك عن بعد عبر AnyDesk لضبط تعريفات الطابعات وتوصيل شبكات الكاشير مجاناً.
+                </p>
+                <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+                    <a href="https://wa.me/201017799018?text=مرحبا+أحتاج+مساعدة+فنية+في+ضبط+السيستم" target="_blank" class="btn btn-primary" data-en="WhatsApp Technical Support 💬" data-ar="الدعم الفني عبر الواتساب 💬">
+                        الدعم الفني عبر الواتساب 💬
+                    </a>
+                    <a href="mailto:support@buildora.com" class="btn btn-outline" style="background: #ffffff; color: #0f172a; border-color: rgba(0,0,0,0.15);" data-en="Email Support Desk" data-ar="مراسلة الدعم بالبريد">
+                        مراسلة الدعم بالبريد
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon"><img src="logo.png" alt="Buildora"></div>
+                    <span>Buildora</span>
+                </a>
+                <p class="footer-desc" data-en="Next-generation AI generator changing the face of enterprise, ecommerce, and workflow automation." data-ar="منصة الذكاء الاصطناعي من الجيل القادم التي تغير وجه المؤسسات والتجارة الإلكترونية وأتمتة سير العمل.">Next-generation AI generator changing the face of enterprise, ecommerce, and workflow automation.</p>
+                <div class="footer-email-box" style="margin-top: 18px; display: inline-flex; align-items: center; gap: 10px; background: #ffffff; border: 1.5px solid rgba(37, 99, 235, 0.25); box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04); padding: 9px 14px; border-radius: 12px; cursor: pointer;" onclick="copySupportEmail(this)">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <span style="font-family: 'Outfit', sans-serif; font-size: 0.88rem; font-weight: 800; color: #0f172a; letter-spacing: 0.3px;">support@buildora.com</span>
+                    <button type="button" class="copy-email-btn" style="background: rgba(37, 99, 235, 0.1); border: 1px solid rgba(37, 99, 235, 0.3); color: #2563eb; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; cursor: pointer; pointer-events: none;">
+                        <span class="copy-text" data-en="Copy" data-ar="نسخ">نسخ</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="footer-links-col">
+                <h5 data-en="Systems & Catalog" data-ar="الأنظمة والكتالوج">Systems & Catalog</h5>
+                <a href="systems-catalog.html" data-en="All 38+ Systems Store" data-ar="متجر كافة الأنظمة (38+ نظام)">All 38+ Systems Store</a>
+                <a href="systems-catalog.html" data-en="POS & Cashier Systems" data-ar="أنظمة الكاشير ونقاط البيع">POS & Cashier Systems</a>
+                <a href="systems-catalog.html" data-en="ERP & Accounting" data-ar="إدارة الشركات والمحاسبة">ERP & Accounting</a>
+                <a href="https://wa.me/201017799018?text=طلب+نظام+مخصص" target="_blank" data-en="Custom Enterprise Request 🚀" data-ar="طلب سيستم خاص لشركتك 🚀">Custom Enterprise Request 🚀</a>
+            </div>
+
+            <div class="footer-links-col">
+                <h5 data-en="Company" data-ar="الشركة">Company</h5>
+                <a href="about.html" data-en="About Buildora" data-ar="عن بيلدورا">About Buildora</a>
+                <a href="about.html#careers" data-en="Careers & Team" data-ar="الوظائف وفريق العمل">Careers & Team</a>
+                <a href="index.html#testimonials" data-en="Client Reviews" data-ar="آراء وتقييمات العملاء">Client Reviews</a>
+                <a href="mailto:support@buildora.com" style="color: #2563eb !important; font-weight: 700; display: flex; align-items: center; gap: 6px;"><span>support@buildora.com</span></a>
+            </div>
+
+            <div class="footer-links-col">
+                <h5 data-en="Legal & Resources" data-ar="الشروط والدعم">Legal & Resources</h5>
+                <a href="privacy.html" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
+                <a href="terms.html" data-en="Terms of Service" data-ar="شروط الخدمة والترخيص">Terms of Service</a>
+                <a href="documentation.html" data-en="Documentation & Setup" data-ar="دليل التشغيل والربط" style="color: #2563eb !important; font-weight: 800;">Documentation & Setup</a>
+                <a href="index.html#faq" data-en="FAQ & Knowledgebase" data-ar="الأسئلة الشائعة والمساعدة">FAQ & Knowledgebase</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="copyright-year">2026</span> Buildora Inc. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+        </div>
+    </footer>
+
+    <script src="localization.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

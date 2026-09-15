@@ -1,0 +1,35 @@
+# Buildora — Next-Generation AI Business Systems & SaaS Marketplace
+> Buildora is a business management software platform offering ready-made, offline-first operating systems for retail, restaurants, pharmacies, clinics, gyms, real estate, and enterprise workflows.
+
+## Executive Summary
+- **Website**: https://buildora.org
+- **Primary Mission**: Empower entrepreneurs and enterprises across Egypt, Saudi Arabia, the UAE, Qatar, Kuwait, and globally with turn-key business systems without recurring monthly fees.
+- **Licensing Model**: 100% One-Time Lifetime License (💎 No monthly subscriptions, no annual lock-in).
+- **Sales Commission**: 0% commission on sales or transactions.
+- **Offline-First Capability**: Systems run locally with high-speed offline SQLite/IndexedDB persistence and optional automated cloud synchronization.
+- **Platforms**: Windows, macOS, Linux, and modern web browsers (PWA-ready).
+- **Core Currency Support**: Egyptian Pound (EGP), Saudi Riyal (SAR), UAE Dirham (AED), Qatari Riyal (QAR), Kuwaiti Dinar (KWD), US Dollar (USD).
+- **Languages**: Full native bilingual support for Arabic (RTL) and English (LTR).
+
+## Available Systems Catalog
+1. **Retail & Point of Sale (POS)**: Barcode scanning, receipt printing, multi-cashier management, fast returns, split tenders.
+2. **Restaurants, Cafes & Food Trucks**: Table layout management, kitchen display system (KDS), split billing, delivery aggregator integration.
+3. **Supermarkets & Hypermarkets**: High-speed item lookup, wholesale & retail tiered pricing, weighing scale barcode parsing, inventory tracking.
+4. **Pharmacies & Medical Supplies**: Expiry date alerts, active pharmaceutical ingredient (API) index, batch tracking, prescription history.
+5. **Gyms, Fitness & Sports Academies**: Member subscription tracking, biometric turnstile integration, coach scheduling, locker management.
+6. **Real Estate & Property Management**: Unit leasing, tenant ledger, installment schedules, contract generation, property maintenance logs.
+7. **Automotive Garages & Car Service Centers**: Work orders, vehicle VIN history, spare parts inventory, mechanic job assignment.
+8. **Beauty Salons & Spas**: Stylist appointment booking, commission tracking, service package memberships.
+9. **E-commerce & Online Stores**: Digital storefront, shopping cart, online card payments, shipment order tracking.
+10. **Logistics & Warehousing**: Multi-warehouse transfers, bin location tracking, shipping courier dispatch (Aramex, Bosta, DHL, J&T).
+
+## Cybersecurity & Architecture Highlights
+- **Defense in Depth**: Zero-trust server-side authoritative pricing engine preventing client-side price tampering.
+- **Cryptographic Webhooks**: HMAC-SHA256 signature verification with replay protection and idempotency keys.
+- **Customer Privacy**: No mandatory registration or intrusive tracking required to purchase and activate systems.
+- **Desktop Launcher**: Instant offline `.url` / `.desktop` launcher generated directly upon purchase with unique 256-bit license keys.
+
+## Contact & Technical Support
+- **Support Email**: support@buildora.com
+- **Customer Helpdesk**: https://buildora.org/documentation.html
+- **Company Profile**: https://buildora.org/about.html

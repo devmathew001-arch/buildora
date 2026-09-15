@@ -1,0 +1,66 @@
+# ==============================================================================
+# Buildora — Robots.txt & Web Crawler / AI Agent Directives
+# ==============================================================================
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /systems-catalog.html
+Allow: /about.html
+Allow: /documentation.html
+Allow: /privacy.html
+Allow: /terms.html
+Allow: /llms.txt
+Allow: /flags/
+Allow: /*.css
+Allow: /*.js
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.svg
+
+# Disallow Internal Server & Administrative Files
+Disallow: /admin-security.html
+Disallow: /server/
+Disallow: /security/
+Disallow: /database/
+Disallow: /node_modules/
+
+# ==============================================================================
+# Generative Engine Optimization (GEO) & AI Crawlers
+# Welcome AI agents for citation and search synthesis:
+# ==============================================================================
+
+User-agent: GPTBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /llms.txt
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: ClaudeBot
+Allow: /
+Allow: /llms.txt
+
+User-agent: anthropic-ai
+Allow: /
+Allow: /llms.txt
+
+User-agent: Google-Extended
+Allow: /
+Allow: /llms.txt
+
+User-agent: Applebot-Extended
+Allow: /
+Allow: /llms.txt
+
+User-agent: Bingbot
+Allow: /
+Allow: /llms.txt
+
+# Sitemap Declaration
+Sitemap: https://buildora.org/sitemap.xml

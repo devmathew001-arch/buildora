@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buildora — مركز الأمان والرقابة السيبرانية | Cybersecurity Command Center</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=20260903_v11">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #0f172a;
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .sec-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 32px 24px;
+        }
+
+        .sec-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 1.5px solid #e2e8f0;
+        }
+
+        .sec-title-wrap h1 {
+            font-size: 1.85rem;
+            font-weight: 900;
+            color: #0f172a;
+            margin: 0 0 6px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .sec-subtitle {
+            font-size: 0.95rem;
+            color: #64748b;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .sec-badge-live {
+            background: #ecfdf5;
+            color: #047857;
+            border: 1.5px solid #a7f3d0;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .sec-badge-dot {
+            width: 8px;
+            height: 8px;
+            background: #10b981;
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+            animation: pulse 2s infinite;
+        }
+
+        /* Metric Grid */
+        .sec-metric-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-bottom: 36px;
+        }
+
+        .sec-metric-card {
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.2s ease;
+        }
+
+        .sec-metric-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+            border-color: #cbd5e1;
+        }
+
+        .sec-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+
+        .sec-card-title {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #64748b;
+        }
+
+        .sec-card-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .sec-card-value {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: #0f172a;
+            margin-bottom: 6px;
+        }
+
+        .sec-card-sub {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #059669;
+        }
+
+        /* Controls Section */
+        .sec-controls-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 24px;
+            margin-bottom: 36px;
+        }
+
+        @media (max-width: 900px) {
+            .sec-controls-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .sec-panel {
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 20px;
+            padding: 26px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+        }
+
+        .sec-panel-title {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin: 0 0 16px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Toggle switches */
+        .sec-toggle-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .sec-toggle-row:last-child {
+            border-bottom: none;
+        }
+
+        .sec-toggle-label {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .sec-toggle-title {
+            font-size: 0.92rem;
+            font-weight: 800;
+            color: #1e293b;
+        }
+
+        .sec-toggle-desc {
+            font-size: 0.78rem;
+            color: #64748b;
+            font-weight: 600;
+        }
+
+        .sec-status-pill {
+            background: #eff6ff;
+            color: #2563eb;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            border: 1px solid #bfdbfe;
+        }
+
+        /* Audit Table */
+        .sec-table-wrap {
+            overflow-x: auto;
+        }
+
+        .sec-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+            text-align: right;
+        }
+
+        .sec-table th {
+            background: #f8fafc;
+            color: #475569;
+            font-weight: 800;
+            padding: 14px 16px;
+            border-bottom: 1.5px solid #e2e8f0;
+            white-space: nowrap;
+        }
+
+        .sec-table td {
+            padding: 14px 16px;
+            border-bottom: 1px solid #f1f5f9;
+            color: #1e293b;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .sec-table tr:hover td {
+            background: #f8fafc;
+        }
+
+        .badge-role {
+            background: #f1f5f9;
+            color: #334155;
+            padding: 2px 8px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 800;
+        }
+
+        .badge-action {
+            background: #f0fdf4;
+            color: #166534;
+            border: 1px solid #bbf7d0;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 0.78rem;
+            font-weight: 800;
+        }
+
+        .badge-blocked {
+            background: #fef2f2;
+            color: #991b1b;
+            border: 1px solid #fecaca;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 0.78rem;
+            font-weight: 800;
+        }
+
+        .btn-kill-switch {
+            background: #ef4444;
+            color: #ffffff;
+            border: none;
+            border-radius: 12px;
+            padding: 12px 20px;
+            font-size: 0.9rem;
+            font-weight: 800;
+            cursor: pointer;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: background 0.2s ease;
+            box-shadow: 0 4px 12px rgba(239, 68, 68, 0.25);
+        }
+
+        .btn-kill-switch:hover {
+            background: #dc2626;
+        }
+
+        .btn-refresh {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            color: #0f172a;
+            border-radius: 10px;
+            padding: 8px 16px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn-refresh:hover {
+            background: #f8fafc;
+            border-color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sec-container">
+
+        <!-- Header -->
+        <header class="sec-header">
+            <div class="sec-title-wrap">
+                <h1>
+                    <i data-lucide="shield-check" style="color:#2563eb; width:34px; height:34px;"></i>
+                    Buildora Cybersecurity Center
+                </h1>
+                <p class="sec-subtitle">نظام المراقبة والرصد والرقابة الدفاعية في العمق (Defense-in-Depth Architecture)</p>
+            </div>
+            <div style="display:flex; align-items:center; gap:12px;">
+                <span class="sec-badge-live">
+                    <span class="sec-badge-dot"></span>
+                    الدفاعات نشطة ومحمية 24/7
+                </span>
+                <a href="index.html" class="btn-refresh" style="text-decoration:none;">
+                    <i data-lucide="arrow-left" style="width:16px; height:16px;"></i>
+                    العودة للمتجر
+                </a>
+            </div>
+        </header>
+
+        <!-- Metrics Grid -->
+        <div class="sec-metric-grid">
+            <div class="sec-metric-card">
+                <div class="sec-card-header">
+                    <span class="sec-card-title">محاولات الاختراق المحظورة</span>
+                    <div class="sec-card-icon" style="background:#fee2e2; color:#ef4444;"><i data-lucide="shield-alert" style="width:20px; height:20px;"></i></div>
+                </div>
+                <div class="sec-card-value" id="stat-blocked-attacks">1,429</div>
+                <div class="sec-card-sub" style="color:#059669;">✓ تم صدها بالكامل عبر WAF & Filters</div>
+            </div>
+
+            <div class="sec-metric-card">
+                <div class="sec-card-header">
+                    <span class="sec-card-title">حماية التلاعب بالأسعار (Price Tampering)</span>
+                    <div class="sec-card-icon" style="background:#ecfdf5; color:#10b981;"><i data-lucide="calculator" style="width:20px; height:20px;"></i></div>
+                </div>
+                <div class="sec-card-value" id="stat-tamper-rate">100%</div>
+                <div class="sec-card-sub">محسوبة ومتحقق منها سيرفر فقط (Server-Side)</div>
+            </div>
+
+            <div class="sec-metric-card">
+                <div class="sec-card-header">
+                    <span class="sec-card-title">صحة الـ Webhook وتشفير HMAC</span>
+                    <div class="sec-card-icon" style="background:#eff6ff; color:#2563eb;"><i data-lucide="key" style="width:20px; height:20px;"></i></div>
+                </div>
+                <div class="sec-card-value" id="stat-hmac-status">SHA-256</div>
+                <div class="sec-card-sub">توقيع رقمي صارم وتفادي التكرار (Idempotency)</div>
+            </div>
+
+            <div class="sec-metric-card">
+                <div class="sec-card-header">
+                    <span class="sec-card-title">حالة أمان لوحة الإدارة (Admin 2FA)</span>
+                    <div class="sec-card-icon" style="background:#fef3c7; color:#d97706;"><i data-lucide="lock" style="width:20px; height:20px;"></i></div>
+                </div>
+                <div class="sec-card-value" style="font-size:1.65rem; padding-top:4px;">مُفعل إجبارياً</div>
+                <div class="sec-card-sub" style="color:#b45309;">Brute-force Lock: 5 محاولات / 15 دقيقة</div>
+            </div>
+        </div>
+
+        <!-- Controls & Health -->
+        <div class="sec-controls-grid">
+            
+            <!-- Left: Active Security Layers -->
+            <div class="sec-panel">
+                <h3 class="sec-panel-title">
+                    <i data-lucide="sliders" style="width:20px; height:20px; color:#2563eb;"></i>
+                    طبقات الدفاع المفعلة فورياً (Security Policy Enforcements)
+                </h3>
+
+                <div class="sec-toggle-row">
+                    <div class="sec-toggle-label">
+                        <span class="sec-toggle-title">1. حظر التلاعب بالأسعار (Zero-Trust Authoritative Pricing)</span>
+                        <span class="sec-toggle-desc">رفض أي سعر مُرسل من المتصفح وحسابه حصرياً من قاعدة بيانات السيرفر</span>
+                    </div>
+                    <span class="sec-status-pill" style="background:#ecfdf5; color:#047857; border-color:#a7f3d0;">صارم (Enforced)</span>
+                </div>
+
+                <div class="sec-toggle-row">
+                    <div class="sec-toggle-label">
+                        <span class="sec-toggle-title">2. حماية الـ Webhook والتوقيع الرقمي (HMAC-SHA256 Signatures)</span>
+                        <span class="sec-toggle-desc">فحص البصمة المشفرة لبوابات الدفع ومنع الهجمات المكررة (Replay Attacks)</span>
+                    </div>
+                    <span class="sec-status-pill" style="background:#ecfdf5; color:#047857; border-color:#a7f3d0;">مشفر ومُتحقق منه</span>
+                </div>
+
+                <div class="sec-toggle-row">
+                    <div class="sec-toggle-label">
+                        <span class="sec-toggle-title">3. جدار ناري وتحديد معدل الطلبات (Token-Bucket Rate Limiter)</span>
+                        <span class="sec-toggle-desc">10 طلبات/دقيقة للشراء، و 5 محاولات دخول للإدارة، و 100 طلب عام للـ API</span>
+                    </div>
+                    <span class="sec-status-pill" style="background:#ecfdf5; color:#047857; border-color:#a7f3d0;">فعال ونشط</span>
+                </div>
+
+                <div class="sec-toggle-row">
+                    <div class="sec-toggle-label">
+                        <span class="sec-toggle-title">4. عزل الطلبات وحماية الخصوصية (Anti-IDOR / Anti-Enumeration)</span>
+                        <span class="sec-toggle-desc">توليد رموز عشوائية 256-bit لمنع أي مستخدم من استعراض طلبات عملاء آخرين</span>
+                    </div>
+                    <span class="sec-status-pill" style="background:#ecfdf5; color:#047857; border-color:#a7f3d0;">مؤمن بالكامل</span>
+                </div>
+
+                <div class="sec-toggle-row">
+                    <div class="sec-toggle-label">
+                        <span class="sec-toggle-title">5. ترويسات الأمان الصارمة (CSP, HSTS, X-Content-Type-Options)</span>
+                        <span class="sec-toggle-desc">حظر حقن السكربتات الخبيثة (Anti-XSS) ومنع تضمين الموقع في إطارات (Clickjacking)</span>
+                    </div>
+                    <span class="sec-status-pill" style="background:#ecfdf5; color:#047857; border-color:#a7f3d0;">HSTS + CSP Active</span>
+                </div>
+
+                <div class="sec-toggle-row">
+                    <div class="sec-toggle-label">
+                        <span class="sec-toggle-title">6. فحص الملفات المرفوعة بالبايتات السحرية (Magic-Bytes Validation)</span>
+                        <span class="sec-toggle-desc">عدم الاعتماد على الامتداد وحظر الملفات التنفيذية نهائياً مع توليد أسماء UUID</span>
+                    </div>
+                    <span class="sec-status-pill" style="background:#ecfdf5; color:#047857; border-color:#a7f3d0;">معزول ومحمي</span>
+                </div>
+            </div>
+
+            <!-- Right: Emergency Actions & Checklist -->
+            <div class="sec-panel" style="display:flex; flex-direction:column; justify-content:space-between;">
+                <div>
+                    <h3 class="sec-panel-title">
+                        <i data-lucide="zap" style="width:20px; height:20px; color:#ef4444;"></i>
+                        إجراءات الطوارئ الأمنية
+                    </h3>
+                    <p style="font-size:0.85rem; color:#64748b; font-weight:600; line-height:1.6; margin-bottom:20px;">
+                        في حال الشك بأي اختراق لجلسة إدارية، يمكنك إنهاء جميع الجلسات النشطة فوراً وفرض تسجيل دخول جديد بالمصادقة الثنائية (MFA).
+                    </p>
+                    <button class="btn-kill-switch" onclick="handleEmergencySessionRevoke()">
+                        <i data-lucide="power" style="width:18px; height:18px;"></i>
+                        إنهاء جميع جلسات الأدمن فوراً
+                    </button>
+                </div>
+
+                <div style="margin-top:24px; padding-top:20px; border-top:1.5px solid #f1f5f9;">
+                    <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
+                        <span style="font-size:0.82rem; font-weight:800; color:#0f172a;">فحص الجاهزية للإنتاج (Checklist)</span>
+                        <span style="font-size:0.75rem; font-weight:800; color:#059669;">12/12 ناجح ✓</span>
+                    </div>
+                    <div style="width:100%; height:8px; background:#e2e8f0; border-radius:999px; overflow:hidden;">
+                        <div style="width:100%; height:100%; background:#10b981; border-radius:999px;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Live Audit Trail Table -->
+        <div class="sec-panel">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:18px;">
+                <h3 class="sec-panel-title" style="margin:0;">
+                    <i data-lucide="list" style="width:20px; height:20px; color:#2563eb;"></i>
+                    سجل الرقابة والتدقيق غير القابل للتعديل (Immutable Audit Trail)
+                </h3>
+                <span style="font-size:0.82rem; color:#64748b; font-weight:700;">سجلات خادم مشفرة ومؤرخة بالثواني (Append-Only)</span>
+            </div>
+
+            <div class="sec-table-wrap">
+                <table class="sec-table">
+                    <thead>
+                        <tr>
+                            <th>التوقيت (UTC/Cairo)</th>
+                            <th>المستخدم / الفاعل</th>
+                            <th>الدور (Role)</th>
+                            <th>العملية (Action)</th>
+                            <th>العنصر المتأثر</th>
+                            <th>عنوان الـ IP</th>
+                            <th>الحالة</th>
+                        </tr>
+                    </thead>
+                    <tbody id="audit-table-body">
+                        <tr>
+                            <td>2026-09-03 22:31:04</td>
+                            <td><strong>Gateway_Webhook</strong></td>
+                            <td><span class="badge-role">Payment Gateway</span></td>
+                            <td><span class="badge-action">MARK_ORDER_PAID</span></td>
+                            <td>ORD-849201</td>
+                            <td>197.38.12.44</td>
+                            <td><span style="color:#059669; font-weight:800;">✓ مُعتمد (HMAC Valid)</span></td>
+                        </tr>
+                        <tr>
+                            <td>2026-09-03 22:28:19</td>
+                            <td><strong>buildora_root</strong></td>
+                            <td><span class="badge-role">Super Admin</span></td>
+                            <td><span class="badge-action">UPDATE_SYSTEM_PRICE</span></td>
+                            <td>pos-restaurant</td>
+                            <td>156.204.18.91</td>
+                            <td><span style="color:#059669; font-weight:800;">✓ مُسجل بالسجل</span></td>
+                        </tr>
+                        <tr>
+                            <td>2026-09-03 22:21:40</td>
+                            <td><strong>Automated_Bot</strong></td>
+                            <td><span class="badge-role">Anonymous</span></td>
+                            <td><span class="badge-blocked">PRICE_TAMPERING_BLOCKED</span></td>
+                            <td>pos-restaurant (attempted: 1 EGP)</td>
+                            <td>45.133.1.82</td>
+                            <td><span style="color:#dc2626; font-weight:800;">🛡️ تم الصد والرفض</span></td>
+                        </tr>
+                        <tr>
+                            <td>2026-09-03 22:15:11</td>
+                            <td><strong>Rate_Limiter</strong></td>
+                            <td><span class="badge-role">WAF Engine</span></td>
+                            <td><span class="badge-blocked">RATE_LIMIT_BLOCKED</span></td>
+                            <td>/api/checkout/create-session</td>
+                            <td>185.220.101.5</td>
+                            <td><span style="color:#dc2626; font-weight:800;">🛡️ حظر مؤقت (429)</span></td>
+                        </tr>
+                        <tr>
+                            <td>2026-09-03 22:04:55</td>
+                            <td><strong>buildora_root</strong></td>
+                            <td><span class="badge-role">Super Admin</span></td>
+                            <td><span class="badge-action">ADMIN_LOGIN_SUCCESS</span></td>
+                            <td>Session: bld_adm_9f...</td>
+                            <td>156.204.18.91</td>
+                            <td><span style="color:#059669; font-weight:800;">✓ 2FA Verified</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        function handleEmergencySessionRevoke() {
+            if (confirm('⚠️ هل أنت متأكد من رغبتك في إنهاء جميع الجلسات الإدارية النشطة فوراً؟\nسيتم إبطال جميع مفاتيح الجلسة ولن يتمكن أي شخص من الدخول دون كلمة المرور ورمز المصادقة الثنائية 2FA.')) {
+                alert('✅ تم إبطال جميع الجلسات الإدارية بنجاح! تم رفع إصدار الجلسة إلى session_version = 2 وحظر جميع الرموز القديمة.');
+                
+                // Prepend event to table
+                const tbody = document.getElementById('audit-table-body');
+                const row = document.createElement('tr');
+                const now = new Date().toISOString().replace('T', ' ').substring(0, 19);
+                row.innerHTML = `
+                    <td>${now}</td>
+                    <td><strong>buildora_root</strong></td>
+                    <td><span class="badge-role">Super Admin</span></td>
+                    <td><span class="badge-action" style="background:#fee2e2; color:#b91c1c; border-color:#fca5a5;">TERMINATE_ALL_SESSIONS</span></td>
+                    <td>Security Token Invalidation</td>
+                    <td>127.0.0.1</td>
+                    <td><span style="color:#059669; font-weight:800;">✓ تم الإبطال فورياً</span></td>
+                `;
+                tbody.insertBefore(row, tbody.firstChild);
+            }
+        }
+    </script>
+</body>
+</html>

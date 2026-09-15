@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Homepage -->
+  <url>
+    <loc>https://buildora.org/</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://buildora.org/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://buildora.org/"/>
+    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://buildora.org/"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://buildora.org/"/>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://buildora.org/"/>
+    <xhtml:link rel="alternate" hreflang="ar-QA" href="https://buildora.org/"/>
+    <xhtml:link rel="alternate" hreflang="ar-KW" href="https://buildora.org/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://buildora.org/"/>
+  </url>
+
+  <!-- Systems Catalog -->
+  <url>
+    <loc>https://buildora.org/systems-catalog.html</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://buildora.org/systems-catalog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://buildora.org/systems-catalog.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-EG" href="https://buildora.org/systems-catalog.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-SA" href="https://buildora.org/systems-catalog.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-AE" href="https://buildora.org/systems-catalog.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-QA" href="https://buildora.org/systems-catalog.html"/>
+    <xhtml:link rel="alternate" hreflang="ar-KW" href="https://buildora.org/systems-catalog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://buildora.org/systems-catalog.html"/>
+  </url>
+
+  <!-- About Us -->
+  <url>
+    <loc>https://buildora.org/about.html</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://buildora.org/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://buildora.org/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://buildora.org/about.html"/>
+  </url>
+
+  <!-- Documentation -->
+  <url>
+    <loc>https://buildora.org/documentation.html</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://buildora.org/documentation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://buildora.org/documentation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://buildora.org/documentation.html"/>
+  </url>
+
+  <!-- Privacy Policy -->
+  <url>
+    <loc>https://buildora.org/privacy.html</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://buildora.org/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://buildora.org/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://buildora.org/privacy.html"/>
+  </url>
+
+  <!-- Terms of Service -->
+  <url>
+    <loc>https://buildora.org/terms.html</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://buildora.org/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://buildora.org/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://buildora.org/terms.html"/>
+  </url>
+</urlset>
