@@ -27,7 +27,7 @@ function initSystemsCatalog() {
     availableSystems = [
         {
             id: 'sys-education-lms',
-            name_ar: 'منصة سهلها لي للتعليم الذكي والسناتر (Buildora Education LMS)',
+            name_ar: 'منصة سهله لي للتعليم الذكي والسناتر (Buildora Education LMS)',
             name_en: 'Buildora Education — All-in-One LMS & Academy Platform',
             category: 'education',
             categoryName_ar: '🎓 التعليم والسناتر والمنصات',
@@ -1264,7 +1264,7 @@ function updateNavbarPurchasedBtn() {
         if (!raw) {
             const defaultSys = {
                 systemId: 'sys-education-lms',
-                systemName: 'Buildora Education — سهلها لي للتعليم الذكي',
+                systemName: 'Buildora Education — سهله لي للتعليم الذكي',
                 systemUrl: window.location.origin + '/systems/education_buildora/dashboard.html',
                 licenseKey: 'BUILDORA-EDU-984210',
                 orderId: 'ORD-774920',
