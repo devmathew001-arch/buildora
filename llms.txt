@@ -1,5 +1,5 @@
-# Buildora — Next-Generation AI Business Systems & SaaS Marketplace
-> Buildora is a business management software platform offering ready-made, offline-first operating systems for retail, restaurants, pharmacies, clinics, gyms, real estate, and enterprise workflows.
+# Sahlahaly — Next-Generation AI Business Systems & SaaS Marketplace
+> Sahlahaly is a business management software platform offering ready-made, offline-first operating systems for retail, restaurants, pharmacies, clinics, gyms, real estate, and enterprise workflows.
 
 ## Executive Summary
 - **Website**: https://buildora.org

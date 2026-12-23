@@ -1,6 +1,6 @@
 /**
  * ==========================================================================
- * Buildora — Centralized Country, Language & Currency Localization System
+ * Sahlahaly — Centralized Country, Language & Currency Localization System
  * ==========================================================================
  */
 
@@ -121,7 +121,7 @@ const DEFAULT_COUNTRIES = {
     }
 };
 
-class BuildoraLocalizationManager {
+class SahlahalyLocalizationManager {
     constructor() {
         this.countries = this.loadAdminConfig();
         this.currentCountry = this.detectInitialCountry();
@@ -526,7 +526,7 @@ class BuildoraLocalizationManager {
 }
 
 // Instantiate global instance
-window.buildoraLocale = new BuildoraLocalizationManager();
+window.buildoraLocale = new SahlahalyLocalizationManager();
 
 // Bridge functions for easy inline HTML calls
 window.setCountry = function(cId, lang = null) {
